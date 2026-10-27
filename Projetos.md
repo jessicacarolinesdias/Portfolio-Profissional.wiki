@@ -11,7 +11,6 @@ Cada apresentação relaciona o problema, a participação da autora, os recurso
 | [Mapeamento e Otimização de Processos](https://github.com/jessicacarolinesdias/Portfolio-Profissional/tree/main/projetos/mapeamento-processos) | Análise AS IS e TO BE, mapas e propostas de melhoria com apoio de BPMN, Excel e Power BI. |
 | [O Poder de Conectar e Transformar](https://github.com/jessicacarolinesdias/Portfolio-Profissional/tree/main/projetos/conectar-transformar) | Autoria de material de capacitação em comunicação, empatia e experiência do usuário. |
 | [Maturidade de Dados](https://github.com/jessicacarolinesdias/Portfolio-Profissional/tree/main/projetos/maturidade-dados) | Pesquisa e material sobre governança, qualidade de dados e Business Intelligence. |
-
 | [Modelos de Roadmaps](https://github.com/jessicacarolinesdias/Portfolio-Profissional/tree/main/projetos/modelos-roadmaps) | Estruturação de seis formatos de planejamento, com planilha de 13 abas, guia visual de oito páginas e modelos em Markdown. |
 
 ## Estágios e evidências
