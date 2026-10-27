@@ -12,9 +12,13 @@ Cada apresentação relaciona o problema, a participação da autora, os recurso
 | [O Poder de Conectar e Transformar](https://github.com/jessicacarolinesdias/Portfolio-Profissional/tree/main/projetos/conectar-transformar) | Autoria de material de capacitação em comunicação, empatia e experiência do usuário. |
 | [Maturidade de Dados](https://github.com/jessicacarolinesdias/Portfolio-Profissional/tree/main/projetos/maturidade-dados) | Pesquisa e material sobre governança, qualidade de dados e Business Intelligence. |
 
+| [Modelos de Roadmaps](https://github.com/jessicacarolinesdias/Portfolio-Profissional/tree/main/projetos/modelos-roadmaps) | Estruturação de seis formatos de planejamento, com planilha de 13 abas, guia visual de oito páginas e modelos em Markdown. |
+
 ## Estágios e evidências
 
 O CicloTrama é apresentado como protótipo funcional em evolução, com capturas reais e dados de exemplo. Orion PMO e IA para qualidade são propostas e protótipos de apoio. As demais apresentações indicam seu formato e seus limites.
+
+A coleção de roadmaps está publicada como material editável, com cenários fictícios para estratégia, PMO, implantação de sistemas, melhoria de processos, SGQ e priorização por horizonte. Os exemplos demonstram os formatos e não representam resultados de empresas.
 
 Entregas produzidas e resultados medidos são descritos separadamente. As ilustrações estão identificadas nas páginas dos projetos.
 
