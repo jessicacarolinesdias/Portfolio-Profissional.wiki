@@ -2,10 +2,11 @@
 
 ## Materiais publicados
 
-- Apresentação profissional e sete páginas de projetos.
+- Apresentação profissional e oito páginas de projetos.
 - Galerias, descrições das entregas e sínteses visuais identificadas.
 - Guia de consulta e orientações para sugestões.
 - Plano de evolução e tarefas com critérios de aceite.
+- [Coleção de seis modelos de roadmaps](https://github.com/jessicacarolinesdias/Portfolio-Profissional/tree/main/projetos/modelos-roadmaps), com planilha editável, guia visual e exemplos fictícios.
 
 ## Melhorias planejadas
 
